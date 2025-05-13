@@ -94,19 +94,19 @@
 <districts id="108" region_id="8" soato_id="1718238" name_uz="Tayloq tumani" name_oz="Тайлоқ тумани" name_ru="Тайлякский район" />
 <districts id="109" region_id="8" soato_id="1718401" name_uz="Samarqand" name_oz="Самарқанд" name_ru="Самарканд" />
 <districts id="110" region_id="8" soato_id="1718406" name_uz="Kattaqo'rg'on" name_oz="Каттақўрғон" name_ru="Каттакурган" />
-<districts id="111" region_id="5723" soato_id="1722201" name_uz="Oltinsoy tumani" name_oz="Олтинсой тумани" name_ru="Алтынсайский район" />
-<districts id="112" region_id="5723" soato_id="1722202" name_uz="Angor tumani" name_oz="Ангор тумани" name_ru="Ангорский район" />
-<districts id="113" region_id="5723" soato_id="1722204" name_uz="Boysun tumani" name_oz="Бойсун тумани" name_ru="Байсунский район" />
-<districts id="114" region_id="5723" soato_id="1722207" name_uz="Muzrabot tumani" name_oz="Музработ тумани" name_ru="Музрабадский район" />
-<districts id="115" region_id="5723" soato_id="1722210" name_uz="Denov tumani" name_oz="Денов тумани" name_ru="Денауский район" />
-<districts id="116" region_id="5723" soato_id="1722212" name_uz="Jarqo'rg'on tumani" name_oz="Жарқўрғон тумани" name_ru="Джаркурганский район" />
-<districts id="117" region_id="5723" soato_id="1722214" name_uz="Qumqo'rg'on tumani" name_oz="Қумқўрғон тумани" name_ru="Кумкурганский район" />
-<districts id="118" region_id="5723" soato_id="1722215" name_uz="Qiziriq tumani" name_oz="Қизириқ тумани" name_ru="Кизирикский район" />
-<districts id="119" region_id="5723" soato_id="1722217" name_uz="Sariosiyo tumani" name_oz="Сариосиё тумани" name_ru="Сариасийский район" />
-<districts id="120" region_id="5723" soato_id="1722220" name_uz="Termiz tumani" name_oz="Термиз тумани" name_ru="Термезский район" />
-<districts id="121" region_id="5723" soato_id="1722221" name_uz="Uzun tumani" name_oz="Узун тумани" name_ru="Узунский район" />
-<districts id="122" region_id="5723" soato_id="1722223" name_uz="Sherobod tumani" name_oz="Шеробод тумани" name_ru="Шерабадский район" />
-<districts id="123" region_id="5723" soato_id="1722226" name_uz="Sho'rchi tumani" name_oz="Шўрчи тумани" name_ru="Шурчинский район" />
+<districts id="111" region_id="9" soato_id="1722201" name_uz="Oltinsoy tumani" name_oz="Олтинсой тумани" name_ru="Алтынсайский район" />
+<districts id="112" region_id="9" soato_id="1722202" name_uz="Angor tumani" name_oz="Ангор тумани" name_ru="Ангорский район" />
+<districts id="113" region_id="9" soato_id="1722204" name_uz="Boysun tumani" name_oz="Бойсун тумани" name_ru="Байсунский район" />
+<districts id="114" region_id="9" soato_id="1722207" name_uz="Muzrabot tumani" name_oz="Музработ тумани" name_ru="Музрабадский район" />
+<districts id="115" region_id="9" soato_id="1722210" name_uz="Denov tumani" name_oz="Денов тумани" name_ru="Денауский район" />
+<districts id="116" region_id="9" soato_id="1722212" name_uz="Jarqo'rg'on tumani" name_oz="Жарқўрғон тумани" name_ru="Джаркурганский район" />
+<districts id="117" region_id="9" soato_id="1722214" name_uz="Qumqo'rg'on tumani" name_oz="Қумқўрғон тумани" name_ru="Кумкурганский район" />
+<districts id="118" region_id="9" soato_id="1722215" name_uz="Qiziriq tumani" name_oz="Қизириқ тумани" name_ru="Кизирикский район" />
+<districts id="119" region_id="9" soato_id="1722217" name_uz="Sariosiyo tumani" name_oz="Сариосиё тумани" name_ru="Сариасийский район" />
+<districts id="120" region_id="9" soato_id="1722220" name_uz="Termiz tumani" name_oz="Термиз тумани" name_ru="Термезский район" />
+<districts id="121" region_id="9" soato_id="1722221" name_uz="Uzun tumani" name_oz="Узун тумани" name_ru="Узунский район" />
+<districts id="122" region_id="9" soato_id="1722223" name_uz="Sherobod tumani" name_oz="Шеробод тумани" name_ru="Шерабадский район" />
+<districts id="123" region_id="9" soato_id="1722226" name_uz="Sho'rchi tumani" name_oz="Шўрчи тумани" name_ru="Шурчинский район" />
 <districts id="125" region_id="10" soato_id="1724206" name_uz="Oqoltin tumani" name_oz="Оқолтин тумани" name_ru="Акалтынский район" />
 <districts id="126" region_id="10" soato_id="1724212" name_uz="Boyovut tumani" name_oz="Боёвут тумани" name_ru="Баяутский район" />
 <districts id="127" region_id="10" soato_id="1724216" name_uz="Sayxunobod tumani" name_oz="Сайхунобод тумани" name_ru="Сайхунабадский район" />
@@ -199,12 +199,12 @@
 <districts id="216" region_id="15" soato_id="1735401" name_uz="Nukus" name_oz="Нукус" name_ru="Нукус" />
 <districts id="2905" region_id="4" soato_id="1708212" name_uz="Sh.Rashidov tumani" name_oz="Ш.Рашидов тумани" name_ru="Ш.Рашидовский район" />
 <districts id="2939" region_id="6" soato_id="1712408" name_uz="Zarafshon" name_oz="Зарафшон" name_ru="Заpафшан" />
-<districts id="2981" region_id="5723" soato_id="1722401" name_uz="Termiz" name_oz="Термиз" name_ru="Термез" />
+<districts id="2981" region_id="9" soato_id="1722401" name_uz="Termiz" name_oz="Термиз" name_ru="Термез" />
 <districts id="2993" region_id="11" soato_id="1726260260" name_uz="Toshkent shahrining tumanlari" name_oz="Тошкент шаҳрининг туманлари" name_ru="null" />
 <districts id="5867" region_id="12" soato_id="1727233" name_uz="Quyichirchiq tumani" name_oz="Қуйичирчиқ тумани" name_ru="Куйичирчикский район" />
 <districts id="8574" region_id="10" soato_id="1724414" name_uz="Baxt shaxar" name_oz="Бахт шахар" name_ru="город Бахт" />
 <districts id="8575" region_id="15" soato_id="1735209" name_uz="Bo‘zatov tumani" name_oz="Бўзатов тумани" name_ru="Бузатовский район" />
-<districts id="8580" region_id="5723" soato_id="1722203" name_uz="Bandixon tumani" name_oz="Бандихон тумани" name_ru="Бандиханский район" />
+<districts id="8580" region_id="9" soato_id="1722203" name_uz="Bandixon tumani" name_oz="Бандихон тумани" name_ru="Бандиханский район" />
 <districts id="8581" region_id="14" soato_id="1733221" name_uz="Tuproqqal’a tumani" name_oz="Тупроққалъа тумани" name_ru="Тупроккалинский район" />
 <districts id="8584" region_id="6" soato_id="1712412" name_uz="G‘ozg‘on tumani" name_oz="Ғозғон тумани" name_ru="Газганский район" />
 <districts id="8587" region_id="11" soato_id="1726292" name_uz="Yangihayot tumani" name_oz="Янгиҳаёт тумани" name_ru="Янгихаётский район" />
