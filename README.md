@@ -39,14 +39,23 @@ Total Quarters (MFY) : 0 <br>
 Last Updated On : 14th December 2026
 
 ## Change logs
-A new beta version available that includes many updates.
+### 🆕 14th December 2026
 
-- Synchronized districts and villages with the latest SOATO classifier (December 2026)
-- Fixed mixed Latin/Cyrillic letters and misspelled names
+Districts, towns and villages are synchronized with the latest SOATO classifier.
+
+- **Moved:** 19 towns and villages linked to their current districts (Ko'kdala, Bo'zatov, Bandixon, Tuproqqal'a, Konimex)
+- **Added:** 5 new records: Bobur, Yettitom, Ko'k O'zek, Iyshan qala, Qizil jar
+- **Removed:** 2 obsolete records: `districts` ID 8574 (Baxt), `villages` ID 1079 (G'ozg'on)
+- **Renamed:** Bo'z tumani => Bo'ston tumani, Marxamat tumani => Marhamat tumani, Sh.Rashidov tumani => Sharof Rashidov tumani
+- **Fixed:** mixed Latin/Cyrillic letters and misspelled names
+
+> ⚠️ Two IDs were removed and 19 records changed their `district_id`. Check your foreign keys before updating. The MSSQL backup is not updated in this version.
+
+### 9th April 2025
+
 - Added SOATO (System of Designation of Administrative-Territorial Entities)
 - Deprecated **Quarters** data (Available old data in MSSQL backups)
 - Fixed bugs
-- etc...
 
 Click **[here](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Update-History)** to read more about the change logs for all the latest updates.
 

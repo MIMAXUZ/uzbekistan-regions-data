@@ -39,13 +39,22 @@ Umumiy MFY lar : 0 <br>
 Oxirgi yangilanish sanasi : 14.12.2026
 
 ## O'zgarishlar
-Ko'p yangilanishlarni o'z ichiga olgan yangi versiya mavjud.
+### 🆕 2026-yil 14-dekabr
 
-- Tumanlar va aholi punktlari so'nggi SOATO klassifikatoriga moslashtirildi (2026-yil dekabr).
-- Aralash lotin/kirill harflari va xato yozilgan nomlar tuzatildi.
-- SOATO (maʼmuriy-hududiy tuzilmalarni belgilash tizimi) qoʻshildi.
-- Eskirgan **Quarters** jadvali ma'lumotlari (MSSQL zaxira nusxalarida mavjud) olib tashlandi,
-- va boshqalar...
+Tumanlar, shaharcha va qishloqlar so'nggi SOATO klassifikatoriga moslashtirildi.
+
+- **Ko'chirildi:** 19 ta shaharcha va qishloq hozirgi tumaniga bog'landi (Ko'kdala, Bo'zatov, Bandixon, Tuproqqal'a, Konimex)
+- **Qo'shildi:** 5 ta yangi yozuv: Bobur, Yettitom, Ko'k O'zek, Iyshan qala, Qizil jar
+- **O'chirildi:** 2 ta eskirgan yozuv: `districts` ID 8574 (Baxt), `villages` ID 1079 (G'ozg'on)
+- **Nomi o'zgardi:** Bo'z tumani => Bo'ston tumani, Marxamat tumani => Marhamat tumani, Sh.Rashidov tumani => Sharof Rashidov tumani
+- **Tuzatildi:** aralash lotin/kirill harflari va xato yozilgan nomlar
+
+> ⚠️ Ikkita ID o'chirildi, 19 ta yozuvning `district_id` qiymati o'zgardi. Yangilashdan oldin tashqi kalitlaringizni tekshiring. MSSQL zaxira nusxasi bu versiyada yangilanmagan.
+
+### 2025-yil 9-aprel
+
+- SOATO (maʼmuriy-hududiy tuzilmalarni belgilash tizimi) qoʻshildi
+- Eskirgan **Quarters** jadvali ma'lumotlari olib tashlandi (MSSQL zaxira nusxalarida mavjud)
 
 Barcha yangilanishlar va o'zgarishlar haqida to'liq ma'lumot olish uchun  **[Ushbu havolaga](https://github.com/MIMAXUZ/uzbekistan-regions-data/wiki/Update-History)** bosing.
 
