@@ -32,15 +32,17 @@ UzbekistanDB.bak | N/A | :white_check_mark:
 
 ## Insights
 Total Regions : 14 <br>
-Total Regions/Cities : 210 <br>
-Total Towns/Districts : 2,641+ <br>
+Total Regions/Cities : 209 <br>
+Total Towns/Districts : 2,645 <br>
 Total Quarters (MFY) : 0 <br>
 
-Last Updated On : 9th April 2025
+Last Updated On : 14th December 2026
 
 ## Change logs
 A new beta version available that includes many updates.
 
+- Synchronized districts and villages with the latest SOATO classifier (December 2026)
+- Fixed mixed Latin/Cyrillic letters and misspelled names
 - Added SOATO (System of Designation of Administrative-Territorial Entities)
 - Deprecated **Quarters** data (Available old data in MSSQL backups)
 - Fixed bugs

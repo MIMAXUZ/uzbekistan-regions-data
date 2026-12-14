@@ -1,3 +1,5 @@
 /.idea
 # Dependency directories
 db/
+# ignore claude files
+.claude/

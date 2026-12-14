@@ -32,15 +32,17 @@ UzbekistanDB.bak | N/A | :white_check_mark:
 
 ## Jamlangan ma'lumotlar
 Umumiy hududlar : 14 <br>
-Umumiy tumanlar / shaharlar : 210 <br>
-Umumiy Qishloq va Shaharchalar : 2,641+ <br>
+Umumiy tumanlar / shaharlar : 209 <br>
+Umumiy Qishloq va Shaharchalar : 2,645 <br>
 Umumiy MFY lar : 0 <br>
 
-Oxirgi yangilanish sanasi : 08.04.2025
+Oxirgi yangilanish sanasi : 14.12.2026
 
 ## O'zgarishlar
 Ko'p yangilanishlarni o'z ichiga olgan yangi versiya mavjud.
 
+- Tumanlar va aholi punktlari so'nggi SOATO klassifikatoriga moslashtirildi (2026-yil dekabr).
+- Aralash lotin/kirill harflari va xato yozilgan nomlar tuzatildi.
 - SOATO (maʼmuriy-hududiy tuzilmalarni belgilash tizimi) qoʻshildi.
 - Eskirgan **Quarters** jadvali ma'lumotlari (MSSQL zaxira nusxalarida mavjud) olib tashlandi,
 - va boshqalar...

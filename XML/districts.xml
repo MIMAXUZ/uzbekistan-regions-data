@@ -4,14 +4,14 @@
 <districts id="16" region_id="2" soato_id="1703202" name_uz="Oltinko'l tumani" name_oz="Олтинкўл тумани" name_ru="Алтынкульский район" />
 <districts id="17" region_id="2" soato_id="1703203" name_uz="Andijon tumani" name_oz="Андижон тумани" name_ru="Андижанский район" />
 <districts id="18" region_id="2" soato_id="1703206" name_uz="Baliqchi tumani" name_oz="Балиқчи тумани" name_ru="Балыкчинский район" />
-<districts id="19" region_id="2" soato_id="1703209" name_uz="Bo'z tumani" name_oz="Бўз тумани" name_ru="Бозский район" />
+<districts id="19" region_id="2" soato_id="1703209" name_uz="Bo'ston tumani" name_oz="Бўстон тумани" name_ru="Бустонский район" />
 <districts id="20" region_id="2" soato_id="1703210" name_uz="Buloqboshi tumani" name_oz="Булоқбоши тумани" name_ru="Булакбашинский район" />
-<districts id="21" region_id="2" soato_id="1703211" name_uz="Jalaquduq tumani" name_oz="Жалақудуқ тумани" name_ru="Джалалкудукский район" />
+<districts id="21" region_id="2" soato_id="1703211" name_uz="Jalaquduq tumani" name_oz="Жалақудуқ тумани" name_ru="Жалакудукский район" />
 <districts id="22" region_id="2" soato_id="1703214" name_uz="Izboskan tumani" name_oz="Избоскан тумани" name_ru="Избасканский район" />
-<districts id="23" region_id="2" soato_id="1703217" name_uz="Ulug'nor tumani" name_oz="Улуғнор тумани" name_ru="Улугноpский район" />
+<districts id="23" region_id="2" soato_id="1703217" name_uz="Ulug'nor tumani" name_oz="Улуғнор тумани" name_ru="Улугнорский район" />
 <districts id="24" region_id="2" soato_id="1703220" name_uz="Qo'rg'ontepa tumani" name_oz="Қўрғонтепа тумани" name_ru="Кургантепинский район" />
 <districts id="25" region_id="2" soato_id="1703224" name_uz="Asaka tumani" name_oz="Асака тумани" name_ru="Асакинский район" />
-<districts id="26" region_id="2" soato_id="1703227" name_uz="Marxamat tumani" name_oz="Мархамат тумани" name_ru="Мархаматский район" />
+<districts id="26" region_id="2" soato_id="1703227" name_uz="Marhamat tumani" name_oz="Марҳамат тумани" name_ru="Мархаматский район" />
 <districts id="27" region_id="2" soato_id="1703230" name_uz="Shahrixon tumani" name_oz="Шаҳрихон тумани" name_ru="Шахриханский район" />
 <districts id="28" region_id="2" soato_id="1703232" name_uz="Paxtaobod tumani" name_oz="Пахтаобод тумани" name_ru="Пахтаабадский район" />
 <districts id="29" region_id="2" soato_id="1703236" name_uz="Xo'jaobod tumani" name_oz="Хўжаобод тумани" name_ru="Ходжаабадский район" />
@@ -26,7 +26,7 @@
 <districts id="38" region_id="3" soato_id="1706232" name_uz="Qorovulbozor tumani" name_oz="Қоровулбозор тумани" name_ru="Караулбазарский район" />
 <districts id="39" region_id="3" soato_id="1706240" name_uz="Peshku tumani" name_oz="Пешку тумани" name_ru="Пешкунский район" />
 <districts id="40" region_id="3" soato_id="1706242" name_uz="Romitan tumani" name_oz="Ромитан тумани" name_ru="Ромитанский район" />
-<districts id="41" region_id="3" soato_id="1706246" name_uz="Jondor tumani" name_oz="Жондор тумани" name_ru="Жандарский район" />
+<districts id="41" region_id="3" soato_id="1706246" name_uz="Jondor tumani" name_oz="Жондор тумани" name_ru="Жондорский район" />
 <districts id="42" region_id="3" soato_id="1706258" name_uz="Shofirkon tumani" name_oz="Шофиркон тумани" name_ru="Шафирканский район" />
 <districts id="43" region_id="3" soato_id="1706401" name_uz="Buxoro" name_oz="Бухоро" name_ru="Бухара" />
 <districts id="44" region_id="3" soato_id="1706403" name_uz="Kogon" name_oz="Когон" name_ru="Каган" />
@@ -40,7 +40,7 @@
 <districts id="53" region_id="4" soato_id="1708225" name_uz="Zafarobod tumani" name_oz="Зафаробод тумани" name_ru="Зафарабадский район" />
 <districts id="54" region_id="4" soato_id="1708228" name_uz="Paxtakor tumani" name_oz="Пахтакор тумани" name_ru="Пахтакорский район" />
 <districts id="55" region_id="4" soato_id="1708235" name_uz="Forish tumani" name_oz="Фориш тумани" name_ru="Фаришский район" />
-<districts id="56" region_id="4" soato_id="1708237" name_uz="Yangiobod tumani" name_oz="Янгиобод тумани" name_ru="Янгиабадский район" />
+<districts id="56" region_id="4" soato_id="1708237" name_uz="Yangiobod tumani" name_oz="Янгиобод тумани" name_ru="Янгиободский район" />
 <districts id="57" region_id="4" soato_id="1708401" name_uz="Jizzax" name_oz="Жиззах" name_ru="Джизак" />
 <districts id="58" region_id="5" soato_id="1710207" name_uz="G'uzor tumani" name_oz="Ғузор тумани" name_ru="Гузарский район" />
 <districts id="59" region_id="5" soato_id="1710212" name_uz="Dehqonobod tumani" name_oz="Деҳқонобод тумани" name_ru="Дехканабадский район" />
@@ -66,7 +66,7 @@
 <districts id="79" region_id="6" soato_id="1712248" name_uz="Uchquduq tumani" name_oz="Учқудуқ тумани" name_ru="Учкудукский район" />
 <districts id="80" region_id="6" soato_id="1712251" name_uz="Xatirchi tumani" name_oz="Хатирчи тумани" name_ru="Хатырчинский район" />
 <districts id="81" region_id="6" soato_id="1712401" name_uz="Navoiy" name_oz="Навоий" name_ru="Навои" />
-<districts id="83" region_id="7" soato_id="1714204" name_uz="Mingbuloq tumani" name_oz="Мингбулоқ тумани" name_ru="Мингбулакский pайон" />
+<districts id="83" region_id="7" soato_id="1714204" name_uz="Mingbuloq tumani" name_oz="Мингбулоқ тумани" name_ru="Мингбулакский район" />
 <districts id="84" region_id="7" soato_id="1714207" name_uz="Kosonsoy tumani" name_oz="Косонсой тумани" name_ru="Касансайский район" />
 <districts id="85" region_id="7" soato_id="1714212" name_uz="Namangan tumani" name_oz="Наманган тумани" name_ru="Наманганский район" />
 <districts id="86" region_id="7" soato_id="1714216" name_uz="Norin tumani" name_oz="Норин тумани" name_ru="Нарынский район" />
@@ -83,7 +83,7 @@
 <districts id="97" region_id="8" soato_id="1718209" name_uz="Jomboy tumani" name_oz="Жомбой тумани" name_ru="Джамбайский район" />
 <districts id="98" region_id="8" soato_id="1718212" name_uz="Ishtixon tumani" name_oz="Иштихон тумани" name_ru="Иштыханский район" />
 <districts id="99" region_id="8" soato_id="1718215" name_uz="Kattaqo'rg'on tumani" name_oz="Каттақўрғон тумани" name_ru="Каттакурганский район" />
-<districts id="100" region_id="8" soato_id="1718216" name_uz="Qo'shrabot tumani" name_oz="Қўшработ тумани" name_ru="Кушрабадский район" />
+<districts id="100" region_id="8" soato_id="1718216" name_uz="Qo'shrabot tumani" name_oz="Қўшработ тумани" name_ru="Кошрабадский район" />
 <districts id="101" region_id="8" soato_id="1718218" name_uz="Narpay tumani" name_oz="Нарпай тумани" name_ru="Нарпайский район" />
 <districts id="102" region_id="8" soato_id="1718224" name_uz="Payariq tumani" name_oz="Паяриқ тумани" name_ru="Пайарыкский район" />
 <districts id="103" region_id="8" soato_id="1718227" name_uz="Pastdarg'om tumani" name_oz="Пастдарғом тумани" name_ru="Пастдаргомский район" />
@@ -111,13 +111,13 @@
 <districts id="126" region_id="10" soato_id="1724212" name_uz="Boyovut tumani" name_oz="Боёвут тумани" name_ru="Баяутский район" />
 <districts id="127" region_id="10" soato_id="1724216" name_uz="Sayxunobod tumani" name_oz="Сайхунобод тумани" name_ru="Сайхунабадский район" />
 <districts id="128" region_id="10" soato_id="1724220" name_uz="Guliston tumani" name_oz="Гулистон тумани" name_ru="Гулистанский район" />
-<districts id="129" region_id="10" soato_id="1724226" name_uz="Sardoba tumani" name_oz="Сардоба тумани" name_ru="Сардобинский район" />
+<districts id="129" region_id="10" soato_id="1724226" name_uz="Sardoba tumani" name_oz="Сардоба тумани" name_ru="Сардобский район" />
 <districts id="130" region_id="10" soato_id="1724228" name_uz="Mirzaobod tumani" name_oz="Мирзаобод тумани" name_ru="Мирзаабадский район" />
 <districts id="131" region_id="10" soato_id="1724231" name_uz="Sirdaryo tumani" name_oz="Сирдарё тумани" name_ru="Сырдарьинский район" />
-<districts id="132" region_id="10" soato_id="1724235" name_uz="Xovos tumani" name_oz="Ховос тумани" name_ru="Хавастский район" />
+<districts id="132" region_id="10" soato_id="1724235" name_uz="Xovos tumani" name_oz="Ховос тумани" name_ru="Хавасский район" />
 <districts id="133" region_id="10" soato_id="1724401" name_uz="Guliston" name_oz="Гулистон" name_ru="Гулистан" />
-<districts id="134" region_id="10" soato_id="1724410" name_uz="Shirin" name_oz="Ширин" name_ru="Шиpин" />
-<districts id="135" region_id="10" soato_id="1724413" name_uz="Yangiyer" name_oz="Янгиер" name_ru="Янгиеp" />
+<districts id="134" region_id="10" soato_id="1724410" name_uz="Shirin" name_oz="Ширин" name_ru="Ширин" />
+<districts id="135" region_id="10" soato_id="1724413" name_uz="Yangiyer" name_oz="Янгиер" name_ru="Янгиер" />
 <districts id="137" region_id="11" soato_id="1726262" name_uz="Uchtepa tumani" name_oz="Учтепа тумани" name_ru="Учтепинский район" />
 <districts id="138" region_id="11" soato_id="1726264" name_uz="Bektemir tumani" name_oz="Бектемир тумани" name_ru="Бектемирский район" />
 <districts id="139" region_id="11" soato_id="1726266" name_uz="Yunusobod tumani" name_oz="Юнусобод тумани" name_ru="Юнусабадский район" />
@@ -127,7 +127,7 @@
 <districts id="143" region_id="11" soato_id="1726280" name_uz="Olmazor tumani" name_oz="Олмазор тумани" name_ru="Алмазарский район" />
 <districts id="144" region_id="11" soato_id="1726283" name_uz="Sirg'ali tumani" name_oz="Сирғали тумани" name_ru="Сергелийский район" />
 <districts id="145" region_id="11" soato_id="1726287" name_uz="Yakkasaroy tumani" name_oz="Яккасарой тумани" name_ru="Яккасарайский район" />
-<districts id="146" region_id="11" soato_id="1726290" name_uz="Yashnobod tumani" name_oz="Яшнобод тумани" name_ru="Яшнабадский район" />
+<districts id="146" region_id="11" soato_id="1726290" name_uz="Yashnobod tumani" name_oz="Яшнобод тумани" name_ru="Яшнободский район" />
 <districts id="147" region_id="11" soato_id="1726294" name_uz="Chilonzor tumani" name_oz="Чилонзор тумани" name_ru="Чиланзарский район" />
 <districts id="148" region_id="12" soato_id="1727206" name_uz="Oqqo'rg'on tumani" name_oz="Оққўрғон тумани" name_ru="Аккурганский район" />
 <districts id="149" region_id="12" soato_id="1727212" name_uz="Ohangaron tumani" name_oz="Оҳангарон тумани" name_ru="Ахангаранский район" />
@@ -148,7 +148,7 @@
 <districts id="165" region_id="12" soato_id="1727407" name_uz="Angren" name_oz="Ангрен" name_ru="Ангрен" />
 <districts id="166" region_id="12" soato_id="1727413" name_uz="Bekobod" name_oz="Бекобод" name_ru="Бекабад" />
 <districts id="167" region_id="12" soato_id="1727415" name_uz="Ohangaron" name_oz="Оҳангарон" name_ru="Ахангаран" />
-<districts id="168" region_id="12" soato_id="1727419" name_uz="Chirchiq" name_oz="Чирчиқ" name_ru="Чиpчик" />
+<districts id="168" region_id="12" soato_id="1727419" name_uz="Chirchiq" name_oz="Чирчиқ" name_ru="Чирчик" />
 <districts id="169" region_id="12" soato_id="1727424" name_uz="Yangiyo'l" name_oz="Янгийўл" name_ru="Янгиюль" />
 <districts id="170" region_id="13" soato_id="1730203" name_uz="Oltiariq tumani" name_oz="Олтиариқ тумани" name_ru="Алтыарыкский район" />
 <districts id="171" region_id="13" soato_id="1730206" name_uz="Qo'shtepa tumani" name_oz="Қўштепа тумани" name_ru="Куштепинский район" />
@@ -168,7 +168,7 @@
 <districts id="185" region_id="13" soato_id="1730401" name_uz="Farg'ona" name_oz="Фарғона" name_ru="Фергана" />
 <districts id="186" region_id="13" soato_id="1730405" name_uz="Qo'qon" name_oz="Қўқон" name_ru="Коканд" />
 <districts id="187" region_id="13" soato_id="1730408" name_uz="Quvasoy" name_oz="Қувасой" name_ru="Кувасай" />
-<districts id="188" region_id="13" soato_id="1730412" name_uz="Marg'ilon" name_oz="Марғилон" name_ru="Маpгилан" />
+<districts id="188" region_id="13" soato_id="1730412" name_uz="Marg'ilon" name_oz="Марғилон" name_ru="Маргилан" />
 <districts id="189" region_id="14" soato_id="1733204" name_uz="Bog'ot tumani" name_oz="Боғот тумани" name_ru="Багатский район" />
 <districts id="190" region_id="14" soato_id="1733208" name_uz="Gurlan tumani" name_oz="Гурлан тумани" name_ru="Гурленский район" />
 <districts id="191" region_id="14" soato_id="1733212" name_uz="Qo'shko'pir tumani" name_oz="Қўшкўпир тумани" name_ru="Кошкупырский район" />
@@ -197,19 +197,18 @@
 <districts id="214" region_id="15" soato_id="1735243" name_uz="Shumanay tumani" name_oz="Шуманай тумани" name_ru="Шуманайский район" />
 <districts id="215" region_id="15" soato_id="1735250" name_uz="Ellikqal'a tumani" name_oz="Элликқалъа тумани" name_ru="Элликкалинский район" />
 <districts id="216" region_id="15" soato_id="1735401" name_uz="Nukus" name_oz="Нукус" name_ru="Нукус" />
-<districts id="2905" region_id="4" soato_id="1708212" name_uz="Sh.Rashidov tumani" name_oz="Ш.Рашидов тумани" name_ru="Ш.Рашидовский район" />
-<districts id="2939" region_id="6" soato_id="1712408" name_uz="Zarafshon" name_oz="Зарафшон" name_ru="Заpафшан" />
+<districts id="2905" region_id="4" soato_id="1708212" name_uz="Sharof Rashidov tumani" name_oz="Шароф Рашидов тумани" name_ru="Шароф Рашидовский район" />
+<districts id="2939" region_id="6" soato_id="1712408" name_uz="Zarafshon" name_oz="Зарафшон" name_ru="Зарафшан" />
 <districts id="2981" region_id="5723" soato_id="1722401" name_uz="Termiz" name_oz="Термиз" name_ru="Термез" />
-<districts id="2993" region_id="11" soato_id="1726260260" name_uz="Toshkent shahrining tumanlari" name_oz="Тошкент шаҳрининг туманлари" name_ru="null" />
+<districts id="2993" region_id="11" soato_id="1726260" name_uz="Toshkent shahrining tumanlari" name_oz="Тошкент шаҳрининг туманлари" name_ru="Районы города Ташкента" />
 <districts id="5867" region_id="12" soato_id="1727233" name_uz="Quyichirchiq tumani" name_oz="Қуйичирчиқ тумани" name_ru="Куйичирчикский район" />
-<districts id="8574" region_id="10" soato_id="1724414" name_uz="Baxt shaxar" name_oz="Бахт шахар" name_ru="город Бахт" />
-<districts id="8575" region_id="15" soato_id="1735209" name_uz="Bo‘zatov tumani" name_oz="Бўзатов тумани" name_ru="Бузатовский район" />
-<districts id="8580" region_id="5723" soato_id="1722203" name_uz="Bandixon tumani" name_oz="Бандихон тумани" name_ru="Бандиханский район" />
-<districts id="8581" region_id="14" soato_id="1733221" name_uz="Tuproqqal’a tumani" name_oz="Тупроққалъа тумани" name_ru="Тупроккалинский район" />
-<districts id="8584" region_id="6" soato_id="1712412" name_uz="G‘ozg‘on tumani" name_oz="Ғозғон тумани" name_ru="Газганский район" />
+<districts id="8575" region_id="15" soato_id="1735209" name_uz="Bo'zatov tumani" name_oz="Бўзатов тумани" name_ru="Бозатауский район" />
+<districts id="8580" region_id="5723" soato_id="1722203" name_uz="Bandixon tumani" name_oz="Бандихон тумани" name_ru="Бандихонский район" />
+<districts id="8581" region_id="14" soato_id="1733221" name_uz="Tuproqqal'a tumani" name_oz="Тупроққалъа тумани" name_ru="Тупроккалинский район" />
+<districts id="8584" region_id="6" soato_id="1712412" name_uz="G'ozg'on" name_oz="Ғозғон" name_ru="Газган" />
 <districts id="8587" region_id="11" soato_id="1726292" name_uz="Yangihayot tumani" name_oz="Янгиҳаёт тумани" name_ru="Янгихаётский район" />
-<districts id="8591" region_id="5" soato_id="1710240" name_uz="Ko‘kdala tumani" name_oz="Кўкдала тумани" name_ru="Кукдалинский район" />
-<districts id="8595" region_id="7" soato_id="1714401365" name_uz="Davlatobod tumani" name_oz="Давлатобод тумани" name_ru="Давлатабадский район" />
+<districts id="8591" region_id="5" soato_id="1710240" name_uz="Ko'kdala tumani" name_oz="Кўкдала тумани" name_ru="Кукдалинский район" />
+<districts id="8595" region_id="7" soato_id="1714401365" name_uz="Davlatobod tumani" name_oz="Давлатобод тумани" name_ru="Давлатободский район" />
 <districts id="8601" region_id="7" soato_id="1714401367" name_uz="Yangi Namangan tumani" name_oz="Янги Наманган тумани" name_ru="Янги Наманганский район" />
 </table_districts>
 </Data>
